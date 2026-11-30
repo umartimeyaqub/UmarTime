@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#082d25">
+  <title>UmarTime</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top"><div class="brand">☾ <span>UmarTime</span></div><p>Your Salah. Your Schedule.</p></header>
+  <main>
+    <section class="welcome"><p class="eyebrow">MASJID UMAR · BRIGHTON BEACH</p><h1>Prayer times</h1><p>232 Neptune Ave, Brooklyn, NY</p></section>
+    <section class="next"><p>NEXT IQAMAH</p><h2 id="next-name">Loading…</h2><strong id="next-time">--:--</strong><p id="countdown"></p></section>
+    <section class="schedule"><h2>Today's mosque times</h2><div id="times"></div></section>
+    <section class="settings"><h2>Edit mosque times</h2><p>These starter times are examples. Changes are saved on this device only.</p><div id="editor"></div><button id="save">Save times</button></section>
+  </main>
+  <nav><a href="#top">Home</a><a href="#qibla">Qibla</a><a href="#quran">Quran</a><a href="#dhikr">Dhikr</a><a href="#settings">Settings</a></nav>
+  <script src="app.js"></script>
+</body>
+</html>
